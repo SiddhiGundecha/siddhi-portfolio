@@ -1,0 +1,55 @@
+SIDDHI GUNDECHA
+Location: Pune, India
+Phone: +91-8975790974
+Email: siddhigundecha07@gmail.com
+
+SUMMARY
+Computer Engineering student with a strong academic record and a foundation in programming, Artificial Intelligence, Machine Learning, and Data Analytics. Eager to apply technical and analytical skills to real-world problems while continuously learning, growing, and contributing to a collaborative team.
+
+EDUCATION
+Modern Education Society's Wadia College of Engineering, Pune (2023-2027)
+Bachelor of Engineering, Computer Engineering
+SGPA: First Year 9.91 | Second Year 9.54 | Third Year 9.78
+
+Nowrosjee Wadia College, Pune (2022-2023)
+Higher Secondary Certificate (HSC): 84.17%
+
+St. Mira's English Medium Secondary School, Pune (2020-2021)
+Secondary School Certificate (SSC): 93.60%
+
+TECHNICAL SKILLS
+Programming: Python, C++, SQL, HTML, CSS
+Core CS: Object-Oriented Programming, Data Structures and Algorithms, DBMS
+Data Analytics: NumPy, Pandas, Matplotlib, Seaborn, Data Preprocessing, Exploratory Data Analysis (EDA)
+Machine Learning: Machine Learning, Deep Learning, Classification, Regression, Clustering, CNNs, Computer Vision, Transfer Learning, Explainable ML
+NLP / Generative AI: Embeddings, Semantic Similarity, RAG, LLMs, Hugging Face, LangChain, LangGraph (Basics)
+Frameworks / Libraries: PyTorch, scikit-learn, XGBoost, SHAP, FastAPI
+Tools / Other: Git, GitHub, Jupyter Notebook, Miniconda, Unity, Blender
+
+PROJECT: Weather Forecast Reliability & Error Risk Analyzer
+Stack: Python, Pandas, XGBoost, SHAP, FastAPI, Open-Meteo API, Meteostat
+Details: Built a data pipeline that compares past temperature forecasts with observed weather, calculates the error, and flags unusually large errors using thresholds set for each city and season. Trained an XGBoost classifier on weather and time-based features to predict when a forecast is likely to be off. Tested it on later, held-out dates and tracked precision, recall, F1-score, and average precision. Used SHAP to show what drives each prediction, and built a FastAPI dashboard for risk checks, historical verification, station maps, and what-if weather scenarios.
+
+PROJECT: AI Smart Agriculture: Plant Health Decision Support System
+Stack: Python, PyTorch, ResNet50, FastAPI, FAISS, Gemini API
+Details: Fine-tuned a ResNet50 model to classify plant diseases across multiple classes. The app shows the top 3 predictions with confidence scores and Grad-CAM heatmaps of what the model focused on. Added live weather data and rule-based environmental risk checks, so results come with prioritized actions and things to monitor. Added similar-image search with FAISS, a Gemini-based farming assistant, and support for English, Hindi, and Marathi in the FastAPI app.
+
+PROJECT: CampusAI (Ongoing)
+Role: AI/ML Developer
+Details: Working on an AI-powered campus platform that matches students with projects, runs automated testing, and recommends learning resources. Building the recommendation side: semantic similarity and skill-based ranking to suggest relevant project matches.
+
+EXPERIENCE
+AR/VR Development Intern, FirebirdVR (Six-month internship)
+Helped develop, test, and debug interactive AR/VR applications using Unity and Blender.
+
+Academic Technical Assistant, Department of Computer Engineering
+Supported the Head of Department with academic and technical tasks.
+
+LEADERSHIP & ACTIVITIES
+Secretary, Computer Society of India (CSI) Student Chapter, MESWCOE
+
+CERTIFICATIONS
+- Machine Learning A-Z (Udemy, 2026)
+- The AI Engineer Course 2026
+- PyTorch for Deep Learning Bootcamp
+- Unity Essentials and Unity Junior Programmer
